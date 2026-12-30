@@ -85,7 +85,7 @@ void *threadF3(void *arg){
 }
 
 int main(){
-        pthread_t thread1, thread2,thread3,sem_wait(&semaphore);
+        pthread_t thread1, thread2, thread3;
 
         sem_init(&semaphore, 0, num); //세마포어 객체 생성
 

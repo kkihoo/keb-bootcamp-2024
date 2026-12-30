@@ -8,8 +8,8 @@ def isprime(n) -> bool: # 화살표는 함수 리턴값의 주석 역할
         return False
     else:
         i = 2
-        while i * i <= number:
-            if number % i == 0:
+        while i * i <= n:
+            if n % i == 0:
                 return False
             i += 1
         return True
@@ -29,9 +29,9 @@ while True :
     elif menu == '3':
         number = int(input("Input number : "))
         if isprime(number):
-            print(f'{number} is NOT prime number!')
-        else:
             print(f'{number} is prime number')
+        else:
+            print(f'{number} is NOT prime number!')
 
     elif menu == '4':
         n1, n2 = map(int, input("Input first second number : ").split())

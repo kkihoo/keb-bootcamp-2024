@@ -55,6 +55,6 @@ class Element:
         self.symbol = symbol
         self.number = number
     def __str__(self):
-        print(f'name : {self.name}, symbol : {self.symbol}, number : {self.number}')
+        return f'name : {self.name}, symbol : {self.symbol}, number : {self.number}'
 e = Element(**el_dict)
-e.dump()
+print(e)
